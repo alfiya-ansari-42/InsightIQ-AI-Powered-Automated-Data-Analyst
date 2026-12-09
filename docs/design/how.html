@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1600px; height: 780px; overflow: hidden; }
+  body { font-family: 'Inter', sans-serif; color: #e2e8f0; position: relative;
+    background:
+      radial-gradient(700px 380px at 50% 55%, rgba(37,99,235,.22), transparent 70%),
+      radial-gradient(500px 300px at 8% 85%, rgba(6,182,212,.16), transparent 70%),
+      radial-gradient(500px 300px at 92% 85%, rgba(245,158,11,.12), transparent 70%),
+      linear-gradient(180deg,#040817,#081028 60%,#0a0f2a); }
+  .head { position: absolute; top: 44px; width: 100%; text-align: center; }
+  .head small { font-size: 14px; letter-spacing: 5px; color: #38bdf8; font-weight: 700; }
+  .head h2 { margin-top: 10px; font-family: 'Inter Display','Inter'; font-size: 44px; font-weight: 800; letter-spacing: -1px;
+    background: linear-gradient(90deg,#fff,#bfdbfe); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .head p { margin-top: 10px; font-size: 17px; color: #94a3b8; }
+  .head p b { color: #e2e8f0; }
+
+  .col { position: absolute; top: 175px; width: 360px; height: 580px; }
+  .c1 { left: 40px; } .c2 { left: 420px; } .c3 { left: 800px; } .c4 { left: 1180px; }
+  .scene3d { position: absolute; inset: 0; perspective: 2000px; }
+  .plat { position: absolute; left: 85px; top: 200px; width: 190px; height: 190px; transform: rotateX(60deg) rotateZ(45deg); border-radius: 20px; }
+  .plat::before { content:""; position:absolute; inset:14px; border-radius:12px;
+    background-image: linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px); background-size: 22px 22px; }
+  .p1 { background: linear-gradient(135deg,#155e75,#0f172a); box-shadow: 0 0 0 1px #22d3eeaa, 1px 1px 0 #0891b2, 2px 2px 0 #0891b2, 3px 3px 0 #0e7490, 4px 4px 0 #0e7490, 5px 5px 0 #155e75, 6px 6px 0 #155e75, 7px 7px 0 #164e63, 8px 8px 0 #164e63, 9px 9px 0 #083344, 10px 10px 0 #083344, 11px 11px 0 #083344, 30px 30px 60px rgba(0,0,0,.6), 0 0 70px rgba(6,182,212,.35); }
+  .p2 { background: linear-gradient(135deg,#3730a3,#0f172a); box-shadow: 0 0 0 1px #818cf8aa, 1px 1px 0 #4f46e5, 2px 2px 0 #4f46e5, 3px 3px 0 #4338ca, 4px 4px 0 #4338ca, 5px 5px 0 #3730a3, 6px 6px 0 #3730a3, 7px 7px 0 #312e81, 8px 8px 0 #312e81, 9px 9px 0 #1e1b4b, 10px 10px 0 #1e1b4b, 11px 11px 0 #1e1b4b, 30px 30px 60px rgba(0,0,0,.6), 0 0 70px rgba(99,102,241,.35); }
+  .p3 { background: linear-gradient(135deg,#1e40af,#0f172a); box-shadow: 0 0 0 1px #60a5faaa, 1px 1px 0 #2563eb, 2px 2px 0 #2563eb, 3px 3px 0 #1d4ed8, 4px 4px 0 #1d4ed8, 5px 5px 0 #1e40af, 6px 6px 0 #1e40af, 7px 7px 0 #1e3a8a, 8px 8px 0 #1e3a8a, 9px 9px 0 #172554, 10px 10px 0 #172554, 11px 11px 0 #172554, 30px 30px 60px rgba(0,0,0,.6), 0 0 70px rgba(37,99,235,.35); }
+  .p4 { background: linear-gradient(135deg,#92400e,#0f172a); box-shadow: 0 0 0 1px #fbbf24aa, 1px 1px 0 #d97706, 2px 2px 0 #d97706, 3px 3px 0 #b45309, 4px 4px 0 #b45309, 5px 5px 0 #92400e, 6px 6px 0 #92400e, 7px 7px 0 #78350f, 8px 8px 0 #78350f, 9px 9px 0 #451a03, 10px 10px 0 #451a03, 11px 11px 0 #451a03, 30px 30px 60px rgba(0,0,0,.6), 0 0 70px rgba(245,158,11,.3); }
+
+  .num { position: absolute; left: 156px; top: 30px; width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; font-weight: 800; font-size: 21px; color: #fff; box-shadow: 0 8px 24px rgba(0,0,0,.5); }
+  .n1 { background: linear-gradient(135deg,#0891b2,#22d3ee); } .n2 { background: linear-gradient(135deg,#4f46e5,#818cf8); }
+  .n3 { background: linear-gradient(135deg,#2563eb,#60a5fa); } .n4 { background: linear-gradient(135deg,#d97706,#fbbf24); }
+  .tag { position: absolute; left: 0; right: 0; top: 88px; text-align: center; }
+  .tag span { font-size: 10.5px; font-weight: 800; letter-spacing: 1.2px; padding: 4px 10px; border-radius: 999px; }
+  .py { background: rgba(37,99,235,.18); color: #93c5fd; border: 1px solid rgba(96,165,250,.4); }
+  .ai { background: rgba(168,85,247,.18); color: #d8b4fe; border: 1px solid rgba(192,132,252,.4); }
+
+  .label { position: absolute; top: 420px; width: 100%; text-align: center; }
+  .label h3 { font-size: 24px; font-weight: 800; color: #fff; letter-spacing: -.3px; }
+  .label p { margin-top: 10px; font-size: 14.5px; line-height: 1.6; color: #94a3b8; }
+  .label p b { color: #cbd5e1; font-weight: 600; }
+
+  .obj { position: absolute; left: 0; right: 0; top: 120px; height: 260px; }
+
+  /* 1: files */
+  .file { position: absolute; width: 104px; height: 130px; border-radius: 10px; background: linear-gradient(160deg,#fff,#d6e4f0);
+    box-shadow: 3px 3px 0 #a7b9cc, 6px 6px 0 #8aa0b8, 0 26px 36px rgba(0,0,0,.55); overflow: hidden; }
+  .file .b { position: absolute; left: 9px; top: 9px; font-size: 10px; font-weight: 900; color: #fff; padding: 3px 7px; border-radius: 5px; }
+  .file table { position: absolute; left: 9px; top: 36px; width: 86px; border-collapse: collapse; }
+  .file td { height: 12px; border: 1px solid #c7d6e6; }
+  .f1 { left: 85px; top: 60px; transform: perspective(600px) rotateY(22deg) rotateZ(-8deg); }
+  .f2 { left: 170px; top: 40px; transform: perspective(600px) rotateY(-18deg) rotateZ(7deg); }
+  .chk { position: absolute; left: 92px; top: 196px; padding: 6px 10px; border-radius: 9px; background: #0f172a; border: 1px solid #22d3ee88; color: #a5f3fc; font-size: 11.5px; font-weight: 700; box-shadow: 0 10px 22px rgba(0,0,0,.5); }
+
+  /* 2: column roles */
+  .rolecard { position: absolute; left: 62px; top: 32px; width: 236px; padding: 12px; border-radius: 14px; background: linear-gradient(180deg,#1e293b,#0f172a); border: 1px solid #334155;
+    box-shadow: 0 26px 44px rgba(0,0,0,.55), 0 0 40px rgba(99,102,241,.25); transform: perspective(900px) rotateY(16deg) rotateX(8deg); }
+  .rolecard .r { display: flex; justify-content: space-between; align-items: center; padding: 6px 8px; border-radius: 8px; background: #0b1120; margin-top: 6px; font-size: 11px; font-family: 'DejaVu Sans Mono', monospace; color: #cbd5e1; }
+  .rolecard .r:first-child { margin-top: 0; }
+  .rolecard .r i { font-style: normal; font-family: 'Inter'; font-size: 9.5px; font-weight: 800; padding: 2px 7px; border-radius: 999px; }
+  .m { background: #1e3a8a; color: #bfdbfe; } .d { background: #134e4a; color: #99f6e4; } .t { background: #713f12; color: #fde68a; } .c { background: #581c87; color: #e9d5ff; }
+  .lens { position: absolute; left: 248px; top: 140px; width: 64px; height: 64px; border-radius: 50%; border: 6px solid #a5b4fc; background: radial-gradient(circle at 35% 35%, rgba(255,255,255,.35), rgba(129,140,248,.12));
+    box-shadow: 0 0 30px rgba(129,140,248,.6); }
+  .lens::after { content:""; position:absolute; width: 10px; height: 38px; background: #a5b4fc; border-radius: 5px; left: 52px; top: 48px; transform: rotate(-45deg); }
+
+  /* 3: math */
+  .formula { position: absolute; padding: 6px 10px; border-radius: 9px; background: #0f172a; border: 1px solid #60a5fa88; color: #bfdbfe; font-family: 'DejaVu Sans Mono', monospace; font-size: 11px; box-shadow: 0 10px 22px rgba(0,0,0,.5); }
+
+  /* 4: report */
+  .report { position: absolute; left: 70px; top: 22px; width: 230px; padding: 12px 13px; border-radius: 14px; background: #fff; color: #0f172a;
+    box-shadow: 0 30px 50px rgba(0,0,0,.6), 0 0 50px rgba(245,158,11,.25); transform: perspective(900px) rotateY(-16deg) rotateX(6deg); }
+  .report .t1 { font-size: 9.5px; font-weight: 800; color: #b45309; letter-spacing: 1px; }
+  .report h5 { font-size: 13px; margin-top: 4px; }
+  .report .row { display: flex; gap: 6px; margin-top: 8px; }
+  .report .row span { flex: 1; font-size: 8.5px; font-weight: 700; padding: 6px 6px; border-radius: 7px; }
+  .report .l { height: 5px; border-radius: 3px; background: #e2e8f0; margin-top: 6px; }
+  .pdf { position: absolute; left: 232px; top: 160px; white-space: nowrap; padding: 7px 11px; border-radius: 9px; background: #0f172a; border: 1px solid #fbbf2488; color: #fde68a; font-size: 11.5px; font-weight: 700; box-shadow: 0 10px 22px rgba(0,0,0,.5); }
+
+  .arrow { position: absolute; top: 452px; width: 60px; height: 22px; }
+  .a1 { left: 370px; } .a2 { left: 750px; } .a3 { left: 1130px; }
+  svg.iso { position: absolute; left: 0; top: 0; overflow: visible; }
+</style>
+</head>
+<body>
+  <div class="head"><small>HOW IT WORKS</small><h2>Python calculates the numbers. AI explains them.</h2>
+    <p>Every KPI, statistic and chart value is <b>computed with pandas</b>. The AI only interprets <b>results that already exist</b>.</p></div>
+
+  <svg class="arrow a1" viewBox="0 0 60 22"><path d="M3 11 H48" stroke="#64748b" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round"/><path d="M44 4 L56 11 L44 18" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <svg class="arrow a2" viewBox="0 0 60 22"><path d="M3 11 H48" stroke="#64748b" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round"/><path d="M44 4 L56 11 L44 18" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <svg class="arrow a3" viewBox="0 0 60 22"><path d="M3 11 H48" stroke="#64748b" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round"/><path d="M44 4 L56 11 L44 18" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+  <!-- 1 -->
+  <div class="col c1">
+    <div class="scene3d"><div class="plat p1"></div></div>
+    <div class="num n1">1</div>
+    <div class="tag"><span class="py">PYTHON</span></div>
+    <div class="obj">
+      <div class="file f1"><span class="b" style="background:#16a34a">CSV</span><table><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table></div>
+      <div class="file f2"><span class="b" style="background:#15803d">XLSX</span><table><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table></div>
+      <div class="chk">✓ validated · ≤ 50 MB</div>
+    </div>
+    <div class="label"><h3>Upload</h3>
+      <p>Drop in a <b>CSV or Excel</b> file. It's checked<br>for format, size, empty data and<br><b>duplicate column names</b>.</p></div>
+  </div>
+
+  <!-- 2 -->
+  <div class="col c2">
+    <div class="scene3d"><div class="plat p2"></div></div>
+    <div class="num n2">2</div>
+    <div class="tag"><span class="py">PYTHON</span> &nbsp;<span class="ai">+ AI</span></div>
+    <div class="obj">
+      <div class="rolecard">
+        <div class="r">Revenue_EUR <i class="m">measure</i></div>
+        <div class="r">Country <i class="d">dimension</i></div>
+        <div class="r">Order_Date <i class="t">date</i></div>
+        <div class="r">Order_Status <i class="c">categorical</i></div>
+      </div>
+      <div class="lens"></div>
+    </div>
+    <div class="label"><h3>Profile &amp; Understand</h3>
+      <p><b>pandas</b> profiles every column: missing values,<br>outliers, duplicates. <b>AI</b> labels each column's<br>business role, and those labels are <b>validated</b>.</p></div>
+  </div>
+
+  <!-- 3 -->
+  <div class="col c3">
+    <div class="scene3d"><div class="plat p3"></div></div>
+    <div class="num n3">3</div>
+    <div class="tag"><span class="py">PYTHON ONLY</span></div>
+    <div class="obj">
+      <svg class="iso" id="iso" width="360" height="260"></svg>
+      <div class="formula" style="left:40px; top:28px; transform: rotate(-4deg)">SUM(Revenue_EUR)</div>
+      <div class="formula" style="left:212px; top:62px; transform: rotate(3deg)">corr = 0.926</div>
+      <div class="formula" style="left:18px; top:150px; transform: rotate(-3deg)">resample("ME")</div>
+    </div>
+    <div class="label"><h3>Compute</h3>
+      <p><b>KPIs</b>, statistics, <b>correlations</b>, breakdowns by<br>category and <b>monthly trends</b>, all<br>calculated in code. No AI guesswork.</p></div>
+  </div>
+
+  <!-- 4 -->
+  <div class="col c4">
+    <div class="scene3d"><div class="plat p4"></div></div>
+    <div class="num n4">4</div>
+    <div class="tag"><span class="py">PYTHON</span> &nbsp;<span class="ai">+ AI</span></div>
+    <div class="obj">
+      <div class="report">
+        <div class="t1">MEETING INSIGHTS</div><h5>Executive summary</h5>
+        <div class="l"></div><div class="l" style="width:85%"></div><div class="l" style="width:70%"></div>
+        <div class="row"><span style="background:#dcfce7;color:#166534">Strengths</span><span style="background:#fee2e2;color:#991b1b">Risks</span><span style="background:#dbeafe;color:#1e40af">Actions</span></div>
+      </div>
+      <div class="pdf">⬇ Export report</div>
+    </div>
+    <div class="label"><h3>Visualize &amp; Explain</h3>
+      <p>Up to <b>15 auto-selected charts</b> with filters,<br>plus a plain-English <b>meeting report</b>:<br>findings, risks, actions, talking points.</p></div>
+  </div>
+
+<script>
+const NS="http://www.w3.org/2000/svg";
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e;}
+function shade(hex,amt){const n=parseInt(hex.slice(1),16);const c=v=>Math.max(0,Math.min(255,v));return `rgb(${c((n>>16)+amt)},${c(((n>>8)&255)+amt)},${c((n&255)+amt)})`;}
+function iso(x,y,z){return [x*0.866-y*0.866,(x+y)*0.5-z];}
+const S=document.getElementById('iso'); const G=el('g',{transform:'translate(122,128)'},S); const s=26;
+const hs=[1.4,2.3,1.9,3.2,2.7]; const cols=['#22d3ee','#3b82f6','#6366f1','#2563eb','#38bdf8'];
+hs.forEach((h,i)=>{const x0=i*s+3,y0=3,w=s-8,dp=s-8,z=h*s;const P=(x,y,zz)=>iso(x,y,zz).join(',');
+ el('polygon',{points:[P(x0,y0+dp,0),P(x0+w,y0+dp,0),P(x0+w,y0+dp,z),P(x0,y0+dp,z)].join(' '),fill:shade(cols[i],-55)},G);
+ el('polygon',{points:[P(x0+w,y0,0),P(x0+w,y0+dp,0),P(x0+w,y0+dp,z),P(x0+w,y0,z)].join(' '),fill:shade(cols[i],-20)},G);
+ el('polygon',{points:[P(x0,y0,z),P(x0+w,y0,z),P(x0+w,y0+dp,z),P(x0,y0+dp,z)].join(' '),fill:shade(cols[i],50)},G);});
+</script>
+</body>
+</html>
