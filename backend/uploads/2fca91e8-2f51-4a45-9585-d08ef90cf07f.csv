@@ -1,0 +1,49 @@
+Order_ID,Order_Date,Product,Category,Region,Sales_Channel,Sales_Representative,Quantity,Unit_Price_EUR,Discount_Rate,Revenue_EUR,Cost_EUR,Profit_EUR,Customer_Rating
+ORD-1044,2026-01-05,27-inch Monitor,Electronics,West,Online,L. Brown,4,289.0,0.0,1156.0,700.0,456.0,4
+ORD-1008,2026-01-06,Noise-Cancelling Headphones,Audio,South,Online,A. Morgan,2,179.0,0.1,322.2,192.0,130.2,5
+ORD-1035,2026-01-07,USB-C Hub,Accessories,North,Online,M. Fischer,3,59.0,0.05,168.15,72.0,96.15,4
+ORD-1033,2026-01-08,27-inch Monitor,Electronics,East,Retail,A. Morgan,4,289.0,0.0,1156.0,700.0,456.0,4
+ORD-1015,2026-01-10,Noise-Cancelling Headphones,Audio,East,Online,L. Brown,1,179.0,0.1,161.1,96.0,65.1,5
+ORD-1045,2026-01-12,Bluetooth Speaker,Audio,West,Partner,L. Brown,2,79.0,0.05,150.1,78.0,72.1,3
+ORD-1032,2026-01-15,Wireless Mouse,Accessories,East,Retail,A. Morgan,4,29.99,0.15,101.97,46.0,55.97,4
+ORD-1016,2026-01-18,Tablet Air,Electronics,East,Online,S. Chen,2,549.0,0.0,1098.0,700.0,398.0,4
+ORD-1009,2026-01-26,27-inch Monitor,Electronics,North,Online,M. Fischer,2,289.0,0.1,520.2,350.0,170.2,5
+ORD-1046,2026-01-29,Mechanical Keyboard,Accessories,South,Online,J. Patel,3,89.0,0.1,240.3,126.0,114.3,5
+ORD-1048,2026-01-31,USB-C Hub,Accessories,East,Online,M. Fischer,4,59.0,0.1,212.4,96.0,116.4,4
+ORD-1017,2026-02-01,Tablet Air,Electronics,East,Retail,J. Patel,4,549.0,0.0,2196.0,1400.0,796.0,4
+ORD-1028,2026-02-02,27-inch Monitor,Electronics,East,Retail,M. Fischer,4,289.0,0.0,1156.0,700.0,456.0,5
+ORD-1014,2026-02-03,27-inch Monitor,Electronics,East,Retail,A. Morgan,2,289.0,0.15,491.3,350.0,141.3,5
+ORD-1004,2026-02-06,Tablet Air,Electronics,South,Retail,A. Morgan,1,549.0,0.15,466.65,350.0,116.65,4
+ORD-1022,2026-02-16,Noise-Cancelling Headphones,Audio,South,Online,L. Brown,3,179.0,0.0,537.0,288.0,249.0,4
+ORD-1036,2026-02-16,USB-C Hub,Accessories,South,Retail,M. Fischer,2,59.0,0.15,100.3,48.0,52.3,4
+ORD-1038,2026-02-17,Bluetooth Speaker,Audio,North,Online,M. Fischer,2,79.0,0.1,142.2,78.0,64.2,5
+ORD-1002,2026-02-21,Mechanical Keyboard,Accessories,South,Partner,A. Morgan,4,89.0,0.0,356.0,168.0,188.0,4
+ORD-1034,2026-02-21,Laptop Pro 14,Electronics,South,Retail,J. Patel,2,1299.0,0.0,2598.0,1640.0,958.0,5
+ORD-1013,2026-02-26,Bluetooth Speaker,Audio,South,Partner,A. Morgan,4,79.0,0.1,284.4,156.0,128.4,5
+ORD-1029,2026-02-27,Mechanical Keyboard,Accessories,North,Online,A. Morgan,2,89.0,0.1,160.2,84.0,76.2,4
+ORD-1041,2026-02-27,USB-C Hub,Accessories,North,Partner,J. Patel,1,59.0,0.05,56.05,24.0,32.05,3
+ORD-1019,2026-03-01,27-inch Monitor,Electronics,North,Online,J. Patel,2,289.0,0.0,578.0,350.0,228.0,3
+ORD-1025,2026-03-03,Wireless Mouse,Accessories,East,Retail,S. Chen,1,29.99,0.1,26.99,11.5,15.49,5
+ORD-1042,2026-03-10,Mechanical Keyboard,Accessories,North,Online,M. Fischer,4,89.0,0.15,302.6,168.0,134.6,5
+ORD-1037,2026-03-14,Tablet Air,Electronics,West,Online,L. Brown,1,549.0,0.0,549.0,350.0,199.0,5
+ORD-1018,2026-03-18,Noise-Cancelling Headphones,Audio,North,Online,A. Morgan,3,179.0,0.1,483.3,288.0,195.3,5
+ORD-1011,2026-03-20,Wireless Mouse,Accessories,West,Retail,A. Morgan,1,29.99,0.0,29.99,11.5,18.49,5
+ORD-1024,2026-03-20,Wireless Mouse,Accessories,South,Online,M. Fischer,4,29.99,0.1,107.96,46.0,61.96,5
+ORD-1012,2026-03-21,Laptop Pro 14,Electronics,East,Retail,A. Morgan,1,1299.0,0.1,1169.1,820.0,349.1,5
+ORD-1021,2026-03-23,Tablet Air,Electronics,South,Online,M. Fischer,1,549.0,0.0,549.0,350.0,199.0,4
+ORD-1003,2026-03-24,Wireless Mouse,Accessories,North,Retail,A. Morgan,4,29.99,0.1,107.96,46.0,61.96,5
+ORD-1031,2026-03-25,Bluetooth Speaker,Audio,North,Retail,M. Fischer,5,79.0,0.0,395.0,195.0,200.0,5
+ORD-1010,2026-03-27,Noise-Cancelling Headphones,Audio,North,Online,L. Brown,1,179.0,0.0,179.0,96.0,83.0,4
+ORD-1001,2026-04-04,Tablet Air,Electronics,North,Online,S. Chen,2,549.0,0.0,1098.0,700.0,398.0,5
+ORD-1006,2026-04-05,Tablet Air,Electronics,North,Online,A. Morgan,1,549.0,0.05,521.55,350.0,171.55,5
+ORD-1023,2026-04-07,27-inch Monitor,Electronics,West,Online,L. Brown,2,289.0,0.15,491.3,350.0,141.3,3
+ORD-1040,2026-04-10,Noise-Cancelling Headphones,Audio,North,Partner,M. Fischer,1,179.0,0.0,179.0,96.0,83.0,5
+ORD-1005,2026-04-11,Bluetooth Speaker,Audio,North,Retail,J. Patel,2,79.0,0.1,142.2,78.0,64.2,4
+ORD-1020,2026-04-11,USB-C Hub,Accessories,North,Online,A. Morgan,3,59.0,0.1,159.3,72.0,87.3,4
+ORD-1047,2026-04-11,Laptop Pro 14,Electronics,West,Online,M. Fischer,3,1299.0,0.05,3702.15,2460.0,1242.15,5
+ORD-1039,2026-04-13,27-inch Monitor,Electronics,West,Partner,M. Fischer,4,289.0,0.1,1040.4,700.0,340.4,5
+ORD-1007,2026-04-14,Tablet Air,Electronics,West,Online,M. Fischer,1,549.0,0.1,494.1,350.0,144.1,5
+ORD-1027,2026-04-17,Mechanical Keyboard,Accessories,South,Partner,L. Brown,3,89.0,0.05,253.65,126.0,127.65,5
+ORD-1026,2026-04-21,Bluetooth Speaker,Audio,North,Online,M. Fischer,2,79.0,0.15,134.3,78.0,56.3,4
+ORD-1030,2026-04-23,Tablet Air,Electronics,North,Online,S. Chen,2,549.0,0.0,1098.0,700.0,398.0,5
+ORD-1043,2026-04-25,Wireless Mouse,Accessories,West,Retail,S. Chen,3,29.99,0.05,85.47,34.5,50.97,4

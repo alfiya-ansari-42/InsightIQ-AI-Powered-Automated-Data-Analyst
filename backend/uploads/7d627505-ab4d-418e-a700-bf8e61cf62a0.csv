@@ -1,0 +1,92 @@
+Order_Date,Product,Category,Country,City,Sales_Channel,Quantity,Unit_Price_EUR,Unit_Cost_EUR,Revenue_EUR,Units_Sold,Order_Status
+2026-01-03,Laptop,Electronics,Germany,Berlin,Online,3.0,1200.0,820.0,3600.0,3,Completed
+2026-01-05,Smartphone,Electronics,France,Paris,Retail,5.0,800.0,560.0,4000.0,5,Completed
+2026-01-08,Desk Chair,Furniture,Germany,Munich,Online,8.0,150.0,90.0,1200.0,8,Completed
+2026-01-12,Monitor,Electronics,Spain,Madrid,Retail,4.0,300.0,210.0,1200.0,4,Completed
+2026-01-15,Notebook Set,Stationery,Germany,Hamburg,Online,20.0,12.0,5.0,240.0,20,Completed
+2026-01-19,Laptop,Electronics,France,Lyon,Retail,2.0,1250.0,850.0,2500.0,2,Completed
+2026-01-22,Office Desk,Furniture,Spain,Barcelona,Online,3.0,400.0,260.0,1200.0,3,Completed
+2026-02-02,Smartphone,Electronics,Germany,,Online,7.0,790.0,550.0,5530.0,7,Completed
+2026-02-06,Monitor,Electronics,France,Paris,Retail,6.0,310.0,215.0,1860.0,6,Completed
+2026-02-09,Desk Chair,Furniture,Germany,Munich,Retail,5.0,145.0,88.0,725.0,5,Completed
+2026-02-13,Notebook Set,Stationery,Spain,Madrid,Online,30.0,11.0,4.5,330.0,30,Completed
+2026-02-17,Laptop,Electronics,Germany,Hamburg,Retail,4.0,1180.0,810.0,4720.0,4,Completed
+2026-02-21,Office Desk,Furniture,France,Lyon,Online,2.0,420.0,275.0,840.0,2,Completed
+2026-02-25,Smartphone,Electronics,Spain,Barcelona,Retail,3.0,820.0,570.0,2460.0,3,Returned
+2026-03-01,Monitor,Electronics,Germany,Berlin,Online,9.0,295.0,205.0,2655.0,9,Completed
+2026-03-04,Desk Chair,Furniture,France,Paris,Online,10.0,155.0,92.0,1550.0,10,Completed
+2026-03-08,Laptop,Electronics,Spain,Madrid,Retail,3.0,1300.0,880.0,3900.0,3,Completed
+2026-03-11,Notebook Set,Stationery,Germany,Munich,Retail,25.0,12.0,5.0,300.0,25,Completed
+2026-03-15,Office Desk,Furniture,Germany,Hamburg,,4.0,390.0,250.0,1560.0,4,Completed
+2026-03-19,Smartphone,Electronics,France,Lyon,Online,6.0,810.0,565.0,4860.0,6,Completed
+2026-03-23,Monitor,Electronics,Spain,Barcelona,Retail,5.0,305.0,212.0,1525.0,5,Completed
+2026-03-27,Desk Chair,Furniture,Germany,Berlin,Retail,7.0,150.0,90.0,1050.0,7,Completed
+2026-04-02,Laptop,Electronics,France,Paris,Online,5.0,1220.0,830.0,6100.0,5,Completed
+2026-04-06,Smartphone,Electronics,Germany,Munich,Retail,8.0,805.0,555.0,6440.0,8,Completed
+2026-04-10,Office Desk,Furniture,Spain,Madrid,Online,,410.0,270.0,1230.0,3,Completed
+2026-04-14,Notebook Set,Stationery,France,Lyon,Retail,40.0,10.0,4.0,400.0,40,Completed
+2026-04-18,Monitor,Electronics,Germany,Hamburg,Online,7.0,315.0,218.0,2205.0,7,Completed
+2026-04-22,Laptop,Electronics,Spain,Barcelona,Retail,2.0,1280.0,870.0,2560.0,2,Completed
+2026-04-26,Desk Chair,Furniture,France,Paris,Online,6.0,148.0,89.0,888.0,6,Cancelled
+2026-04-29,Smartphone,Electronics,Germany,Berlin,Online,10.0,795.0,552.0,7950.0,10,Completed
+2026-05-03,Office Desk,Furniture,Germany,Munich,Retail,5.0,405.0,265.0,2025.0,5,Completed
+2026-05-07,Laptop,Electronics,France,Lyon,Online,4.0,-405.0,840.0,4960.0,4,Completed
+2026-05-11,Monitor,Electronics,Spain,Madrid,Retail,8.0,299.0,208.0,2392.0,8,Completed
+2026-05-15,Notebook Set,Stationery,Germany,Hamburg,Online,35.0,11.5,4.8,402.5,35,Completed
+2026-05-19,Smartphone,Electronics,France,Paris,Retail,5.0,830.0,575.0,4150.0,5,Completed
+2026-05-23,Desk Chair,Furniture,Spain,Barcelona,Online,9.0,152.0,91.0,1368.0,9,Completed
+2026-05-27,Laptop,Electronics,Germany,Berlin,Retail,3.0,1210.0,825.0,3630.0,3,Completed
+2026-05-31,Office Desk,Furniture,France,Lyon,Online,2.0,395.0,255.0,790.0,2,Completed
+2026-06-04,Monitor,Electronics,Germany,Munich,Online,6.0,320.0,220.0,1920.0,6,Completed
+2026-06-08,Smartphone,Electronics,Spain,Barcelona,Retail,4.0,815.0,565.0,3260.0,4,Completed
+2026-06-12,Laptop,Electronics,Germany,Hamburg,Online,6.0,1190.0,815.0,999999.0,6,Completed
+2026-06-16,Desk Chair,Furniture,France,Paris,Retail,12.0,149.0,90.0,1788.0,12,Completed
+2026-06-20,Notebook Set,Stationery,Spain,Madrid,Online,28.0,12.0,5.0,336.0,28,Completed
+2026-06-24,Office Desk,Furniture,Germany,Berlin,Retail,4.0,415.0,275.0,1660.0,4,Completed
+2026-06-28,Smartphone,Electronics,France,Lyon,Online,7.0,825.0,570.0,5775.0,7,Completed
+2026-07-02,Laptop,Electronics,Spain,Barcelona,Retail,4.0,1260.0,855.0,5040.0,4,Completed
+2026-07-06,Monitor,Electronics,Germany,Berlin,Online,10.0,310.0,215.0,3100.0,10,Completed
+2026-07-10,Desk Chair,Furniture,France,Lyon,Online,8.0,158.0,94.0,1264.0,8,Completed
+2026-07-14,Smartphone,Electronics,Germany,Munich,Retail,9.0,810.0,560.0,7290.0,9,Completed
+2026-07-18,Office Desk,Furniture,Spain,Madrid,Online,3.0,425.0,280.0,1275.0,3,Completed
+2026-07-22,Notebook Set,Stationery,Germany,Hamburg,Retail,45.0,10.5,4.2,472.5,45,Completed
+2026-07-26,Laptop,Electronics,France,Paris,Online,5.0,1275.0,865.0,6375.0,5,Completed
+2026-07-30,Monitor,Electronics,Spain,Barcelona,Retail,7.0,305.0,212.0,2135.0,7,Unknown
+2026-08-03,Smartphone,Electronics,Germany,Berlin,Online,12.0,820.0,565.0,9840.0,12,Completed
+2026-08-07,Desk Chair,Furniture,Spain,Madrid,Retail,11.0,155.0,92.0,1705.0,11,Completed
+2026-08-11,Laptop,Electronics,Germany,Munich,Online,4.0,1230.0,835.0,4920.0,4,Completed
+2026-08-15,Office Desk,Furniture,France,Paris,Retail,5.0,430.0,285.0,2150.0,5,Completed
+2026-08-19,Monitor,Electronics,Germany,Hamburg,Online,8.0,325.0,225.0,2600.0,8,Completed
+2026-08-23,Notebook Set,Stationery,France,Lyon,Online,32.0,11.0,4.5,352.0,32,Completed
+2026-08-27,Smartphone,Electronics,Spain,Barcelona,Retail,6.0,840.0,580.0,5040.0,6,Returned
+2026-09-01,Laptop,Electronics,Germany,Berlin,Online,7.0,1290.0,875.0,9030.0,7,Completed
+2026-09-05,Desk Chair,Furniture,Germnay,Paris,Retail,9.0,160.0,95.0,1440.0,9,Completed
+2026-09-09,Monitor,Electronics,Spain,Madrid,Online,6.0,315.0,218.0,1890.0,6,Completed
+2026-09-13,Office Desk,Furniture,Germany,Munich,Online,4.0,420.0,275.0,1680.0,4,Completed
+2026-09-17,Smartphone,Electronics,France,Lyon,Retail,8.0,835.0,578.0,6680.0,8,Completed
+2026-09-21,Notebook Set,Stationery,Germany,Hamburg,Online,50.0,12.0,5.0,600.0,50,Completed
+2026-09-25,Laptop,Electronics,Spain,Barcelona,Retail,3.0,1310.0,890.0,3930.0,3,Completed
+2026-09-29,Desk Chair,Furniture,Germany,Berlin,Online,10.0,153.0,91.0,1530.0,10,Completed
+2026-10-03,Monitor,Electronics,France,Paris,Online,9.0,330.0,228.0,2970.0,9,Completed
+2026-10-07,Smartphone,Electronics,Germany,Munich,Retail,11.0,845.0,585.0,9295.0,11,Completed
+2026-10-11,Laptop ,Electronics,Germany,Hamburg,Online,5.0,1270.0,860.0,6350.0,5,Completed
+2026-10-15,Office Desk,Furniture,Spain,Madrid,Retail,3.0,435.0,290.0,1305.0,3,Completed
+2026-10-19,Notebook Set,Stationery,France,Lyon,Online,38.0,11.5,4.7,437.0,38,Completed
+2026-10-23,Desk Chair,Furniture,Germany,Berlin,Retail,8.0,158.0,94.0,1264.0,8,Completed
+2026-10-27,Smartphone,Electronics,Spain,Barcelona,Online,7.0,850.0,590.0,5950.0,7,Completed
+2026-11-02,Laptop,Electronics,France,Paris,Retail,6.0,1320.0,895.0,7920.0,6,Completed
+2026-11-06,Monitor,Electronics,Germany,Munich,Online,12.0,335.0,230.0,4020.0,12,Completed
+2026-11-10,Office Desk,Furniture,Germany,Hamburg,Online,4.0,440.0,295.0,1760.0,4,Completed
+2026-11-14,Smartphone,Electronics,France,Lyon,Retail,9.0,860.0,595.0,7740.0,9,Completed
+2026-11-18,Desk Chair,Furniture,Spain,Barcelona,Online,13.0,162.0,96.0,2106.0,13,Completed
+2026-11-22,Notebook Set,Stationery,Germany,Berlin,Retail,42.0,12.0,5.0,504.0,42,Completed
+2026-11-26,Laptop,Electronics,Spain,Madrid,Online,4.0,1340.0,910.0,5360.0,4,Completed
+2026-11-30,Monitor,Electronics,France,Paris,Retail,10.0,340.0,235.0,3400.0,10,Completed
+2026-12-02,Smartphone,Electronics,Germany,Berlin,Online,14.0,875.0,605.0,12250.0,14,Completed
+2026-12-06,Laptop,Electronics,Germany,Munich,Retail,5.0,1350.0,920.0,6750.0,5,Completed
+2026-12-10,Office Desk,Furniture,France,Lyon,Online,3.0,450.0,300.0,1350.0,3,Completed
+2026-12-14,Desk Chair,Furniture,Spain,Madrid,Retail,10.0,165.0,98.0,1650.0,10,Completed
+2026-12-18,Monitor,Electronics,Germany,Hamburg,Online,9.0,350.0,240.0,3150.0,9,Completed
+2026-12-22,Notebook Set,Stationery,France,Paris,Online,55.0,12.0,5.0,660.0,55,Completed
+2026-12-27,Smartphone,Electronics,Spain,Barcelona,Retail,8.0,890.0,615.0,7120.0,8,Completed
+2026-01-19,Laptop,Electronics,France,Lyon,Retail,2.0,1250.0,850.0,2500.0,2,Completed
