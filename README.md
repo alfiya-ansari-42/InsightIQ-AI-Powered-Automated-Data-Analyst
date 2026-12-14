@@ -11,7 +11,27 @@
 ![Vite](https://img.shields.io/badge/Build-Vite-646CFF?logo=vite&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Style-Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white)
 
+[Explore the walkthrough](#walkthrough-one-dataset-start-to-finish) ·
+[View architecture](#the-big-picture) ·
+[Run locally](#running-it-locally)
+
 </div>
+
+> **InsightIQ turns tabular data into business understanding.** Upload a CSV or Excel file, explore automatically generated analytics, and prepare a structured report with findings, risks, recommended actions and meeting talking points.
+
+## At a glance
+
+| Capability | What it does |
+| --- | --- |
+| **Automated profiling** | Summarises dataset structure, column types, missing values, duplicates and numeric distributions. |
+| **AI-assisted understanding** | Interprets column meaning and analytical roles from the dataset profile. |
+| **Dynamic analytics** | Calculates statistics, category breakdowns, correlations and time-series trends with Python. |
+| **Interactive dashboard** | Organises recommended visualisations into Overview, Trends, Categories and Deep Analysis sheets. |
+| **Meeting-ready insights** | Produces an executive summary, key findings, business assessment, actions and talking points. |
+| **PDF export** | Uses the browser's print flow to save the complete report as a PDF. |
+
+**Built with:** Python · FastAPI · pandas · OpenAI · React · TypeScript · Recharts
+
 
 ---
 
@@ -46,7 +66,9 @@ In this README I'll walk through the system the way a user sees it, one screen a
 - [Tech stack](#tech-stack)
 - [Project structure](#project-structure)
 - [API reference](#api-reference)
+- [Data handling and privacy](#data-handling-and-privacy)
 - [Running it locally](#running-it-locally)
+- [Testing and verification](#testing-and-verification)
 - [Limitations and future work](#limitations-and-future-work)
 
 ---
@@ -78,7 +100,7 @@ flowchart LR
     I --> J[React Frontend]
 ```
 
-One idea shapes the whole design: **Python does the maths, and the AI does the explaining.** Every number in the final report is calculated with pandas first. The language model only interprets those numbers. It never calculates them, so it can't invent figures.
+One idea shapes the whole design: **Python calculates the metrics, and the AI explains the evidence.** Quantitative results are calculated by the Python analytics pipeline before they are provided to the language model. This separation makes numerical claims easier to trace and verify; generated explanations should still be reviewed against the underlying results and business context.
 
 Now let's follow a dataset through the system.
 
@@ -354,9 +376,9 @@ And that's the full journey: **one upload, one API call, and you go from a raw C
 
 A few choices that shape how the system works:
 
-- **The AI never calculates numbers.** All maths happens in pandas, and the language model only receives calculated evidence. This keeps the figures correct and makes every statement checkable.
+- **Separate calculation from interpretation.** Python and pandas calculate the quantitative results; the language model interprets the prepared evidence. This improves traceability, but AI-generated explanations still require review.
 - **Structured AI output.** Dataset understanding uses a Pydantic `response_format`, and insights use JSON mode. The frontend always gets fields it can render, not free text it has to parse.
-- **Only summaries go to the AI.** Profiles and statistics are sent, not the raw rows. That keeps prompts small and keeps the full dataset off third-party servers.
+- **Limit what is sent to the AI.** The pipeline sends a dataset profile and calculated evidence rather than intentionally sending the complete dataset rows. The profile includes sample values, however, so those values may also be included in the AI request. Review or redact sensitive fields before using real or confidential data.
 - **One endpoint for the UI.** `/dashboard` returns everything in a single response, while the individual endpoints (`/profile`, `/kpis`, `/insights`...) stay available for debugging or reuse.
 - **Filtering on the client.** Charts carry their own data, so filters update instantly without another backend or AI call.
 - **No fixed template.** Column roles, KPIs, charts and filters all come from the data itself, so the same pipeline works for sales, HR, marketing or any other tabular dataset.
