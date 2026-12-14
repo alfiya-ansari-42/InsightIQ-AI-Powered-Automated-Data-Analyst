@@ -1,0 +1,51 @@
+Row ID,Order ID,Order Date,Ship Date,Ship Mode,Customer Name,Segment,Country,City,State,Region,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
+1,ORD-2025-0001,2025-11-24,2025-11-25,Same Day,Avery Collins,Consumer,United States,Oregon,Oregon,West,Furniture,Tables,Office Desk,767.0,2,0.2,250.18
+2,ORD-2025-0002,2025-02-17,2025-02-19,Standard Class,Rowan Foster,Consumer,United States,New York,New York,East,Technology,Accessories,USB-C Hub,1602.35,7,0.2,424.59
+3,ORD-2025-0003,2025-12-24,2025-12-28,First Class,Cameron Reed,Corporate,United States,Minnesota,Minnesota,Central,Furniture,Tables,Dining Table,165.53,2,0.0,55.69
+4,ORD-2025-0004,2025-01-23,2025-01-29,Second Class,Rowan Foster,Corporate,United States,Florida,Florida,South,Office Supplies,Binders,Presentation Binder,302.06,6,0.3,82.02
+5,ORD-2025-0005,2025-02-10,2025-02-12,Standard Class,Cameron Reed,Home Office,United States,Nevada,Nevada,West,Office Supplies,Art,Sketch Pad,100.06,3,0.05,19.39
+6,ORD-2025-0006,2025-03-29,2025-04-03,Standard Class,Rowan Foster,Corporate,United States,Pennsylvania,Pennsylvania,East,Office Supplies,Art,Sketch Pad,236.55,4,0.0,91.87
+7,ORD-2025-0007,2025-07-25,2025-07-28,First Class,Morgan Patel,Consumer,United States,Washington,Washington,West,Technology,Copiers,Compact Printer,3127.68,8,0.3,508.32
+8,ORD-2025-0008,2025-10-15,2025-10-20,Standard Class,Rowan Foster,Consumer,United States,Colorado,Colorado,Central,Technology,Machines,Desktop Computer,3790.11,4,0.05,966.02
+9,ORD-2025-0009,2025-02-26,2025-02-28,Standard Class,Skyler James,Home Office,United States,Massachusetts,Massachusetts,East,Technology,Phones,Desk Phone,4033.38,7,0.15,829.27
+10,ORD-2025-0010,2025-02-28,2025-03-06,First Class,Alex Kim,Consumer,United States,Minnesota,Minnesota,Central,Furniture,Bookcases,Metal Bookcase,806.0,3,0.3,36.88
+11,ORD-2025-0011,2025-09-17,2025-09-18,First Class,Peyton Ross,Corporate,United States,Texas,Texas,Central,Furniture,Bookcases,Wooden Bookcase,343.46,1,0.15,130.13
+12,ORD-2025-0012,2025-05-03,2025-05-04,Second Class,Riley Morgan,Home Office,United States,New York,New York,East,Furniture,Furnishings,Desk Lamp,303.36,3,0.15,19.29
+13,ORD-2025-0013,2025-11-07,2025-11-11,Second Class,Taylor Brooks,Consumer,United States,Pennsylvania,Pennsylvania,East,Technology,Copiers,Laser Printer,2581.46,6,0.2,540.88
+14,ORD-2025-0014,2025-06-23,2025-06-24,Standard Class,Alex Kim,Consumer,United States,Pennsylvania,Pennsylvania,East,Furniture,Chairs,Conference Chair,152.91,1,0.0,20.82
+15,ORD-2025-0015,2025-05-23,2025-05-29,Second Class,Jordan Lee,Consumer,United States,Georgia,Georgia,South,Technology,Accessories,USB-C Hub,1998.18,8,0.15,221.7
+16,ORD-2025-0016,2025-12-04,2025-12-08,Standard Class,Taylor Brooks,Consumer,United States,Colorado,Colorado,Central,Office Supplies,Art,Marker Set,15.94,2,0.3,3.12
+17,ORD-2025-0017,2025-04-08,2025-04-13,Standard Class,Avery Collins,Home Office,United States,Georgia,Georgia,South,Office Supplies,Paper,Notebook Paper,187.87,8,0.0,56.88
+18,ORD-2025-0018,2025-10-04,2025-10-05,Second Class,Jamie Rivera,Consumer,United States,Washington,Washington,West,Furniture,Furnishings,Wall Clock,1160.64,8,0.15,91.31
+19,ORD-2025-0019,2025-07-19,2025-07-22,Standard Class,Quinn Murphy,Corporate,United States,North Carolina,North Carolina,South,Office Supplies,Art,Marker Set,109.32,4,0.0,27.15
+20,ORD-2025-0020,2025-01-30,2025-01-31,Same Day,Jordan Lee,Home Office,United States,Georgia,Georgia,South,Furniture,Chairs,Ergonomic Office Chair,682.89,2,0.3,33.93
+21,ORD-2025-0021,2025-05-07,2025-05-12,Same Day,Morgan Patel,Home Office,United States,California,California,West,Office Supplies,Storage,Storage Box,231.67,4,0.1,76.7
+22,ORD-2025-0022,2025-11-27,2025-11-30,Second Class,Peyton Ross,Corporate,United States,North Carolina,North Carolina,South,Furniture,Chairs,Dining Chair,145.46,2,0.05,37.28
+23,ORD-2025-0023,2025-02-05,2025-02-07,First Class,Peyton Ross,Home Office,United States,Minnesota,Minnesota,Central,Furniture,Furnishings,Area Rug,1750.07,5,0.3,250.08
+24,ORD-2025-0024,2025-02-23,2025-02-25,First Class,Alex Kim,Corporate,United States,Illinois,Illinois,Central,Furniture,Tables,Dining Table,1732.44,5,0.3,337.81
+25,ORD-2025-0025,2025-05-09,2025-05-10,Second Class,Quinn Murphy,Corporate,United States,Nevada,Nevada,West,Office Supplies,Binders,Ring Binder Set,397.39,6,0.3,6.62
+26,ORD-2025-0026,2025-10-10,2025-10-16,Second Class,Jamie Rivera,Consumer,United States,Florida,Florida,South,Furniture,Chairs,Conference Chair,947.94,3,0.1,196.5
+27,ORD-2025-0027,2025-01-22,2025-01-25,Same Day,Cameron Reed,Home Office,United States,Illinois,Illinois,Central,Office Supplies,Paper,Copy Paper,64.0,2,0.2,4.55
+28,ORD-2025-0028,2025-03-21,2025-03-23,Second Class,Riley Morgan,Consumer,United States,Pennsylvania,Pennsylvania,East,Office Supplies,Binders,Ring Binder Set,402.93,6,0.15,45.43
+29,ORD-2025-0029,2025-12-26,2025-12-27,Second Class,Jamie Rivera,Corporate,United States,Florida,Florida,South,Office Supplies,Paper,Copy Paper,253.38,8,0.05,92.18
+30,ORD-2025-0030,2025-05-23,2025-05-24,First Class,Morgan Patel,Home Office,United States,Minnesota,Minnesota,Central,Technology,Machines,Tablet,5362.77,6,0.0,692.79
+31,ORD-2025-0031,2025-05-16,2025-05-17,Standard Class,Quinn Murphy,Corporate,United States,Nevada,Nevada,West,Office Supplies,Storage,Storage Box,69.17,2,0.2,20.28
+32,ORD-2025-0032,2025-01-01,2025-01-06,First Class,Alex Kim,Corporate,United States,Ohio,Ohio,East,Office Supplies,Binders,Presentation Binder,344.39,6,0.0,66.16
+33,ORD-2025-0033,2025-12-08,2025-12-12,Second Class,Cameron Reed,Home Office,United States,Colorado,Colorado,Central,Technology,Copiers,Compact Printer,1655.65,4,0.15,256.98
+34,ORD-2025-0034,2025-06-04,2025-06-08,Same Day,Rowan Foster,Home Office,United States,Oregon,Oregon,West,Office Supplies,Paper,Notebook Paper,246.77,6,0.15,38.44
+35,ORD-2025-0035,2025-03-28,2025-04-03,Second Class,Avery Collins,Consumer,United States,Oregon,Oregon,West,Technology,Copiers,Compact Printer,2589.34,4,0.05,367.7
+36,ORD-2025-0036,2025-05-06,2025-05-10,Standard Class,Peyton Ross,Consumer,United States,Nevada,Nevada,West,Office Supplies,Paper,Notebook Paper,286.17,8,0.05,57.0
+37,ORD-2025-0037,2025-08-06,2025-08-08,First Class,Rowan Foster,Corporate,United States,Massachusetts,Massachusetts,East,Furniture,Tables,Office Desk,829.36,8,0.15,131.47
+38,ORD-2025-0038,2025-11-10,2025-11-16,Same Day,Skyler James,Consumer,United States,Virginia,Virginia,South,Furniture,Furnishings,Wall Clock,2110.83,5,0.3,450.35
+39,ORD-2025-0039,2025-05-21,2025-05-25,Second Class,Jamie Rivera,Home Office,United States,Oregon,Oregon,West,Furniture,Bookcases,Metal Bookcase,2969.45,6,0.0,1260.98
+40,ORD-2025-0040,2025-03-20,2025-03-26,Same Day,Peyton Ross,Home Office,United States,New York,New York,East,Office Supplies,Art,Sketch Pad,296.75,8,0.05,39.17
+41,ORD-2025-0041,2025-12-23,2025-12-24,Second Class,Drew Parker,Consumer,United States,Virginia,Virginia,South,Furniture,Bookcases,Metal Bookcase,3321.68,7,0.15,672.66
+42,ORD-2025-0042,2025-05-20,2025-05-24,Standard Class,Peyton Ross,Corporate,United States,Florida,Florida,South,Office Supplies,Storage,Storage Box,215.76,3,0.05,16.36
+43,ORD-2025-0043,2025-10-31,2025-11-05,Second Class,Drew Parker,Corporate,United States,California,California,West,Technology,Machines,Laptop,1544.79,8,0.1,433.35
+44,ORD-2025-0044,2025-06-22,2025-06-26,First Class,Taylor Brooks,Home Office,United States,Colorado,Colorado,Central,Office Supplies,Binders,Presentation Binder,64.42,1,0.0,5.16
+45,ORD-2025-0045,2025-02-05,2025-02-11,Second Class,Drew Parker,Home Office,United States,California,California,West,Furniture,Tables,Office Desk,473.55,3,0.15,74.77
+46,ORD-2025-0046,2025-05-12,2025-05-15,Same Day,Jamie Rivera,Home Office,United States,New York,New York,East,Furniture,Bookcases,Wooden Bookcase,513.38,1,0.2,70.46
+47,ORD-2025-0047,2025-04-12,2025-04-13,Standard Class,Alex Kim,Home Office,United States,New York,New York,East,Technology,Copiers,Compact Printer,346.16,1,0.15,55.59
+48,ORD-2025-0048,2025-06-24,2025-06-25,First Class,Cameron Reed,Home Office,United States,Virginia,Virginia,South,Furniture,Furnishings,Wall Clock,3194.11,8,0.15,1040.05
+49,ORD-2025-0049,2025-09-05,2025-09-09,Same Day,Casey Bennett,Consumer,United States,North Carolina,North Carolina,South,Office Supplies,Paper,Copy Paper,376.47,5,0.05,61.48
+50,ORD-2025-0050,2025-09-11,2025-09-14,First Class,Alex Kim,Consumer,United States,Massachusetts,Massachusetts,East,Furniture,Bookcases,Metal Bookcase,1074.14,6,0.2,139.23

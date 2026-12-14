@@ -1,0 +1,28 @@
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Large archive files
+Archive.zip
+
+# Python
+.venv/
+__pycache__/
+
+# Node
+node_modules/
+dist/
+# macOS
+.DS_Store
+__MACOSX/
+
+# Python caches
+*.pyc
+
+# User-uploaded datasets (keep the folder only)
+backend/uploads/*
+!backend/uploads/.gitkeep
