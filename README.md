@@ -4,6 +4,9 @@
 
 **Turn raw datasets into interactive dashboards, business insights, and meeting-ready reports.**
 
+**Created by [Alfiya Ansari](https://github.com/alfiya-ansari-42)**  
+*AI & Data Science Project Developer*
+
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/Frontend-React-61DAFB?logo=react&logoColor=black)](https://react.dev/)
@@ -398,23 +401,7 @@ Potential future improvements include deployment support, analysis caching, stro
 
 ---
 
-## Author
-
-**Alfiya Ansari**  
-AI & Data Science Project Developer
-
-- GitHub: [@alfiya-ansari-42](https://github.com/alfiya-ansari-42)
-- Project repository: [InsightIQ – AI-Powered Automated Data Analyst](https://github.com/alfiya-ansari-42/InsightIQ-AI-Powered-Automated-Data-Analyst)
-
----
-
 <div align="center">
-
-### If you find InsightIQ useful, please consider giving the repository a ⭐
-
-Your support helps the project reach more developers and encourages further improvements.
-
-[![Star this repository](https://img.shields.io/github/stars/alfiya-ansari-42/InsightIQ-AI-Powered-Automated-Data-Analyst?style=social)](https://github.com/alfiya-ansari-42/InsightIQ-AI-Powered-Automated-Data-Analyst)
 
 **InsightIQ — From data to decisions.**
 
